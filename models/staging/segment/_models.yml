@@ -3,8 +3,11 @@ version: 2
 
 models:
   - name: int_segment__link_clicked
-    access: public
+    config:
+      access: public
   - name: int_segment__pages
-    access: public
+    config:
+      access: public
   - name: int_segment__tracks
-    access: public
+    config:
+      access: public
